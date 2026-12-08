@@ -10,14 +10,16 @@ To write a Python program that calculates the **sum of all elements** in a list.
 
 ## 🧾 Program
 
-```
-items=[153,147,124,102]
-print(sum(items))
-```
+Add code here
 
+```
+numbers = [10, 20, 30, 40, 50]
+total = sum(numbers)
+print(total)
+
+```
 ## Output
-
-![image](https://github.com/user-attachments/assets/8b6ca71e-37d6-4302-8b6f-c7ddf7f6d0d1)
+<img width="1418" height="440" alt="image" src="https://github.com/user-attachments/assets/9d312f24-f06b-4b72-a677-bd51280138d4" />
 
 ## Result
-Thus the program executed successfully.
+Thus To write a Python program that calculates the sum of all elements in a list. Hence the code has been executed successfully.
